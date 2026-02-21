@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMULÁRIO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <!--Testo principal-->
+        <section>
+            <h1 class="se">Formulário Pessoal</h1>
+            <p class="p-header">Indique seus dados aqui abaixo </p>
+        </section>
+    </header>
+
+    <main>
+        <!--Nome -->
+        <section>
+            <form c>
+                <label for="name" class="label-1">Nome</label>
+                <input class="input-1" type="text" name="name1" id="name1" placeholder="Digite seu primeiro nome...">
+            </form>
+        </section>
+        <!-- Sobrenome -->
+        <section>
+            <form>
+                <label for="nome" class="label-1">Sobrenome</label>
+                <input class="input-1" type="text" name="nome2" id="nome2" placeholder="Digite seu sobrenome...">
+            </form>
+        </section>
+        <!-- Data de nascimento-->
+        <section>
+            <form>
+                <label for="data" class="label-1">Data de nascimento</label>
+                <input class="input-2" type="date" name="data" id="data">
+            </form>
+        </section>
+        <!-- Email -->
+        <section>
+            <form>
+                <label for="email" class="label-">Email</label>
+                <input class="input-email" type="email" name="emal" id="email" placeholder="Digite seu email...">
+            </form>
+        </section>
+        <!-- Filhos -->
+        <section>
+            <form>
+                <label for="filhos" class="label-1"><strong>Quantos filhos você tem?</strong></label><br>
+                <label for="filho0" class="label-">0 Filhos</label>
+                <input class="input-radio" type="radio" name="filho" id="filho0"><br>
+                <label for="filho1" class="label1">1 Filho</label>
+                <input class="input-radio" type="radio" name="filho" id="filho1"><br>
+                <label for="filho2" class="label-">2 Filhos</label>
+                <input class="input-radio" type="radio" name="filho" id="filho2"><br>
+                <label for="filho3" class="label-">3 Filhos</label>
+                <input class="input-radio" type="radio" name="filho" id="filho3"><br>
+                <label for="filho4" class="label-">4 Filhos</label>
+                <input class="input-radio" type="radio" name="filho" id="filho4"><br>
+                <label for="filho5+" class="label-">Mais de 5 Filhos</label>
+                <input class="input-radio" type="radio" name="filho" id="filho5+">
+            </form>
+        </section>
+        <!-- trabalho -->
+        <section>
+            <form>
+                
+                <details>
+                    <summary>No que você trabalha?</summary>
+                    <label for="CLT">CLT</label>
+                    <input class="input-checkbox"type="checkbox" name="CLT" id="CLT"><br>
+                    <label for="Autônomo">Autônomo</label>
+                    <input class="input-checkbox" type="checkbox" name="Autônomo" id="Autônomo"><br>
+                    <label for="PJ">PJ</label>
+                    <input class="input-checkbox" type="checkbox" name="PJ" id="PJ"><br>
+                    <label for="Desempregado">Desenpregado</label>
+                    <input class="input-checkbox" type="checkbox" name="Desenpregado" id="Desenpregado"><br>
+                    <label  for="Estágio">Estagio</label>
+                    <input class="input-checkbox" type="checkbox" name="Estagio" id="Estagio"><br>
+                    <label for="Estudante">Estudante</label>
+                    <input class="input-checkbox" type="checkbox" name="Estudante" id="Estudante">
+                </details>
+            </form>
+        </section>
+        <!-- Nível escolar -->
+        <section>
+            <form>
+                <h3><strong>Qual o seu nível escolar?</strong></h3>
+
+                <label for="fundamental"><abbr title="1°ano á 9°ano">Fundamental</abbr></label>
+                <input class="input-radio-2" type="radio" name="escola" id="escola1"><br>
+                <label for="ensino-medio"><abbr title="1°ano á 3° do Ensino Médio">Ensino Médio</abbr></label>
+                <input class="input-radio-2" type="radio" name="escola" id="escola2"><br>
+                <label for="superior"><abbr title="Faculdade">Superior</abbr></label>
+                <input class="input-radio-2" type="radio" name="escola" id="escola3"><br>
+            </form>
+        </section>
+        <!--botão do fromulário-->
+        <section>
+            <button class="button-formulario">Envie seu formulário</button>
+        </section>
+        
+     
+        <!-- feedback-->
+        <section>
+            <form>
+            <label for="feedback--">De seu feedback sobre o formulário:</label><br>
+            <textarea id="feedback" name="feedback" placeholder="Digite seu feedback aqui..."></textarea>
+            </form>
+        </section>
+        <!--botão do feedback-->
+        <section>
+            <button class="button-feedback">Envie seu feedback</button>
+        </section>
+    </main>
+
+    <footer>
+        <nav>
+        <p class="p-footer">Obrigado por ter feito nosso formulário, esperamos que tenha-mos te ajudado. <a href="#">mais sobre nós</a></p>
+        </nav>
+    </footer>
+</body>
+
+</html>

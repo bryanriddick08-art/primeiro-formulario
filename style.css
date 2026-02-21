@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0.5em;
+    background-color: yellow;
+    font-family: "Poppins", sans-serif;
+    font-size: 3em;
+}
+
+.p-header {
+    color: yellow;
+}
+
+header {
+    padding: 0.2em;
+    text-align: center;
+    background-color: #000;
+    color: #fff;
+    border-radius: 10px;
+    border: 2px solid yellow;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    margin-left: 0.5em;
+    margin-top: 1em;
+    padding: 1em;
+    border: 1px solid #000;
+    border-radius: 5px;
+    background-color: white;
+}
+
+.label-1 {
+    font-size: 1em;
+    color: #000;
+}
+
+.input-1 {
+    outline: none;
+    width: 100%;
+    height: 2em;
+    font-size: 0.5em;
+    border: 1px solid yellow;
+    border-radius: 20px;
+    padding: 6px;
+    text-align: center;
+    color: #000;
+    background-color: #000;
+}
+
+.input-1::placeholder {
+    color: #fff;
+}
+
+.input-2 {
+    font-size: 0.5em;
+    width: 100%;
+    height: 2.3em;
+    outline: none;
+    border: 1px solid yellow;
+    border-radius: 20px;
+    padding: 6px;
+    text-align: center;
+    color: #fff;
+    background-color: #000;
+}
+
+.input-radio,
+.input-checkbox {
+    accent-color: yellow;
+    width: 2em;
+    height: 2em;
+    background-color: black;
+    color: white;
+    -webkit-text-fill-color: white;
+}
+
+.input-radio:focus {
+    color: white;
+    background-color: black;
+}
+
+.input-email {
+    outline: none;
+    height: 2em;
+    width: 100%;
+    font-size: 0.5em;
+    border: 1px solid yellow;
+    border-radius: 20px;
+    padding: 6px;
+    text-align: center;
+    color: #000;
+    background-color: #000;
+}
+
+
+.input-radio:focus {
+    color: white;
+    background-color: black;
+}
+
+
+.input-radio:hover,
+.input-checkbox:hover {
+    cursor: pointer;
+}
+
+.input-radio-2 {
+    width: 2em;
+    height: 2em;
+    accent-color: yellow;
+    text-decoration: none;
+}
+
+.input-radio-2:hover {
+    cursor: pointer;
+}
+
+summary {
+    font-weight: bold;
+    font-size: 1em;
+}
+
+abbr {
+    text-decoration: none;
+}
+
+abbr:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.button-formulario,
+.button-feedback {
+    width: 100%;
+    height: 5em;
+    text-align: center;
+    background-color: yellow;
+    border: 2px solid rgba(0, 0, 0, 1);
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.button-formulario,
+.button-feedback:hover {
+    cursor: pointer;
+}
+
+textarea {
+    width: 100%;
+    height: 4em;
+    padding: 20px;
+
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"] {
+    background-color: black;
+    color: white;
+    -webkit-text-fill-color: white;
+}
+
+input:focus {
+    color: white !important;
+    -webkit-text-fill-color: white !important;
+}
+
+footer {
+    margin-top: 1em;
+    font-size: 0.5em;
+    padding: 0.2em;
+    text-align: center;
+    background-color: #000;
+    color: #fff;
+    border-radius: 10px;
+    border: 2px solid yellow;
+}
+
+a {
+    color: yellow;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
